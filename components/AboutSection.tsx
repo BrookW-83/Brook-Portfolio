@@ -29,14 +29,14 @@ const AboutSection = () => {
           </h3>
           <p className="max-w-xl mt-4">{AboutSectionData.pTag2}</p>
 
-          <Link href="#contact" passHref>
+          {/* <Link href="#contact" passHref>
             <Button className="border-1 border-tertiary/40 text-tertiary/90 shadow-[0px_0_15px_rgba(100,255,218,0.2)]  font-semibold w-36 px-9 py-6 mt-6 flex justify-center ease-in-out items-center group transition-all duration-300 hover:shadow-[0px_0_15px_rgba(255,255,255,0.8)] hover:scale-105">
               {HeroSectionData.button}
               <span className="ml-1 transition-all group-hover:-translate-x-1 duration-300">
                 <FaArrowRightLong />
               </span>
             </Button>
-          </Link>
+          </Link> */}
         </motion.div>
 
         {/* Right side: Animated coder image with eyes following the mouse */}

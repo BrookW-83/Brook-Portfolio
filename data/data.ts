@@ -8,7 +8,7 @@ export const HeroSectionData = {
   hTag: "I’m Brook Worku Alemu .",
   hTag2: "I make websites that go brr.",
   pTag2:
-    "I am a software engineer with a passion for building web applications. I have experience in JavaScript/TypeScript, React, Next.js and Node.js.I am currently working at a startup where I am responsible for building and maintaining the company's web applications. I am also involved in the design and development of new features.In my free time, I enjoy learning new technologies and working on personal projects. I am also an avid reader and enjoy spending time with my family and friends. In my free time, I enjoy learning new technologies and working on personal projects. I am also an avid reader and enjoy spending time with my family and friends.",
+    "I am a software engineer with a passion for building web applications. I have experience in JavaScript/TypeScript, React, Next.js and Node.js.I am currently working at a startup where I am responsible for building and maintaining the company's web applications. I am also involved in the design and development of new features.In my free time, I enjoy learning new technologies and working on personal projects. I am also an avid reader and enjoy spending time with my family and friends. In my free time, I enjoy learning new technologies and working on personal projects. I am also an avid reader and enjoy spending time with my family and friendsI’m a software engineer experienced in building and scaling web applications across startups and community platforms, with a track record of reducing load times, improving SEO, and resolving high-priority bugs. I’ve owned deployments, set up monitoring pipelines on Google Cloud, and led CI/CD adoption. My work spans frontend and backend — from designing state management in React and Next.js to integrating payment services and subscription systems in Node.js and .NET Core — and I’ve mentored junior developers through reviews and walkthroughs. I enjoy tackling complex problems, collaborating across teams, and delivering features that serve thousands of users, while continuously learning, experimenting, and refining my craft.",
   heroImage: "/images/hero.png",
   button: "Get In Touch",
 };
@@ -23,7 +23,7 @@ export const AboutSectionData = {
   hTag: "Hi there!",
   h1Tag: "I’m Brook, your go-to software engineer.",
   pTag2:
-    "I’m a full-stack developer who loves making cool web applications, While I specialize in JavaScript and Python i have a knack for picking up new things, My main expertise lies in crafting robust server-side solutions that keep everything running smoothly. When I’m not in front of a screen, you can find me diving into a good book or reading about the latest trends in technology.",
+    "I’m a software engineer with experience building and scaling web applications, from optimizing performance and SEO to developing backend systems in Node.js and .NET Core. I’ve led deployments, set up CI/CD and monitoring pipelines on GCP, and contributed features serving thousands of users, driving projects from design to release.",
   animatedImg: "/animatedcoder4.svg",
 };
 // Updated TechStacks with more detailed information
@@ -268,12 +268,26 @@ export const menuItems = [
 
 export const projects = [
   {
+    name: "Masar",
+    tag: "featured project",
+    description: [
+      "Masar is a platform built for HR consultancy and recruitment solutions.",
+      "It delivers specialized services in recruitment, consultancy, and human capital development to meet the evolving needs of organizations across Qatar and the GCC.",
+      "Offers end-to-end HR solutions, including Recruitment & Talent Acquisition, Performance Management Systems, and Training & Development.",
+    ],
+    imageurl: "/images/masar.png",
+    technologies: ["Go", "Next.js", "Flutter", "MongoDb", "OAuth 3.0"],
+    github: "",
+    url: "https://masar.qa/",
+  },
+
+  {
     name: "Akil",
     tag: "featured project",
     description: [
-          "Akil is a platform that connects talent with opportunities and enables organizations to manage talent effectively.",
-          "It features a sleek interface that lists opportunities with search and filter options and allows users to browse organizations from the talent side.",
-          "For organizations, it offers tools to manage talent and applicants, including AI-reviewed resumes.",
+      "Akil is a platform that connects talent with opportunities and enables organizations to manage talent effectively.",
+      "It features a sleek interface that lists opportunities with search and filter options and allows users to browse organizations from the talent side.",
+      "For organizations, it offers tools to manage talent and applicants, including AI-reviewed resumes.",
     ],
     imageurl: "/images/akil.png",
     technologies: ["Go", "Next.js", "Flutter", "MongoDb"],
@@ -282,7 +296,7 @@ export const projects = [
   },
 
   {
-    name: "rideshare",
+    name: "Rideshare",
     tag: "featured project",
     description: [
       "Rideshare is an innovative web and mobile application that connects users to find and book rides with others.",
@@ -316,31 +330,17 @@ export const projects = [
   },
 
   {
-    name: "nath. store",
+    name: "A2SV Community Portal",
     tag: "fun project",
     description: [
-      "Nath. Store is a fun project I created as a comprehensive e-commerce platform for buying and selling products.",
-      "It features a user-friendly interface where users can browse products, select items, and edit their values before adding them to their shopping cart.",
-      "Users can easily navigate to the shop section and enjoy a hassle-free purchasing process.",
+      "A recruitment and management platform for potential candidates of the A2SV educational program.",
+      "Includes an dashboard to track candidate progress, host contests, assess performance, and publish learning materials and challenges.",
+      "Enables candidates to sign up, apply, participate in contests, and track their progress easily.",
     ],
-    github: "https://github.com/nathnaelteshome/react-e-commerce-app.git",
-    imageurl: "/images/e-comomerce.png",
-    technologies: ["React", "Express.js", "SCSS", "MongoDB"],
-    url: "https://nathstore.vercel.app/",
-  },
-
-  {
-    name: "chat app",
-    tag: "fun project",
-    description: [
-      "Chat App is a fun project I worked on that allows users to communicate in real-time.",
-      "With a user-friendly interface, you can send and receive messages instantly.",
-      "Users can create accounts to save their favorite chats and contacts, making communication more efficient and enjoyable.",
-    ],
-    github: "https://github.com/nathnaelteshome/react-chat-app",
-    imageurl: "/images/chatapp.png",
-    technologies: ["Redux", "Vite", "React", "Tailwind CSS"],
-    url: "https://github.com/nathnaelteshome/react-chat-app",
+    github: "https://github.com/Endalebob/community-portal",
+    imageurl: "/images/a2sv-community-portal.png",
+    technologies: ["Next.js", ".NET Core", "Redux", "MongoDB"],
+    url: "https://t-web-project.vercel.app/",
   },
 ];
 
