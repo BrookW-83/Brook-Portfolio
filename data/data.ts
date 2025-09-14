@@ -24,7 +24,7 @@ export const AboutSectionData = {
   h1Tag: "I’m Brook, your go-to software engineer.",
   pTag2:
     "I’m a software engineer with experience building and scaling web applications, from optimizing performance and SEO to developing backend systems in Node.js and .NET Core. I’ve led deployments, set up CI/CD and monitoring pipelines on GCP, and contributed features serving thousands of users, driving projects from design to release.",
-  animatedImg: "/animatedcoder4.svg",
+  animatedImg: "/animatedcoder2.png",
 };
 // Updated TechStacks with more detailed information
 export const TechStacks = {
